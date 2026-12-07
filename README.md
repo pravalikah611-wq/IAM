@@ -9,8 +9,11 @@ Requirements
 
 
 AWS Account
+
 Internet Connection
+
 Web Browser
+
 Amazon S3 Bucket
 
 
