@@ -1,12 +1,19 @@
 EXPERIMENT 6: Implement Identity Management Using Amazon IAM
+
+
 Aim
+
 To create and configure IAM users and groups in AWS, assign permissions using IAM policies, enable console access, and verify role-based access to Amazon S3.
 
 Requirements
+
+
 AWS Account
 Internet Connection
 Web Browser
 Amazon S3 Bucket
+
+
 PART A — ACCESS AWS IAM
 Step 1: Login to AWS Management Console
 Open a web browser.
